@@ -1,0 +1,130 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# JarvisLM — .gitignore
+# Tailored for a PyTorch / Python ML project on Windows/macOS/Linux.
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Model weights & checkpoints ───────────────────────────────────────────────
+# These are large binary files (50–400 MB each) that should never live in git.
+# Use DVC, HuggingFace Hub, or cloud storage (S3/GCS) for model artefacts.
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.tflite
+
+# ── Generated datasets ────────────────────────────────────────────────────────
+# The JSONL file is small enough to commit, but raw corpora and large datasets
+# should be excluded. Adjust the exception below if you want to pin the
+# synthetic dataset to the repo (currently allowed).
+# data/
+# *.jsonl      ← intentionally NOT excluded so jarvis_turkish.jsonl is committed
+
+# Large text corpora used for pretraining (may be many GB)
+*.txt.gz
+*.tar.gz
+*.zip
+raw_data/
+corpora/
+
+# ── Python runtime artefacts ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]           # .pyc  .pyo  .pyd
+*.pyo
+*.pyd
+*$py.class
+.Python
+
+# Distribution / build artefacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+MANIFEST
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+secrets.yaml
+secrets.toml
+config.local.*
+api_keys.py
+
+# ── IDE / editor artefacts ────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# ── Jupyter Notebooks ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Operating system artefacts ────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ── Testing & coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Logging & profiling ───────────────────────────────────────────────────────
+logs/
+*.log
+wandb/
+tensorboard_logs/
+runs/
+mlruns/
+*.prof
+
+# ── Temporary files ───────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.swo
+tmp/
+temp/
