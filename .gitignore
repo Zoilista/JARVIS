@@ -1,0 +1,127 @@
+```gitignore
+# ══════════════════════════════════════════════════════════════════════════════
+# JARVIS — .gitignore
+# PyTorch / Python ML project
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Model weights & checkpoints ───────────────────────────────────────────────
+checkpoints/
+llm/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.tflite
+
+# ── Generated datasets & raw corpora ──────────────────────────────────────────
+
+# Large JARVIS training corpus
+llm/data/corpus/
+
+# Other raw or generated datasets
+raw_data/
+corpora/
+*.txt.gz
+*.tar.gz
+*.zip
+
+# JSONL datasets are intentionally allowed.
+# Example: llm/data/jarvis_turkish.jsonl
+
+# ── Python runtime artefacts ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+.Python
+
+# ── Distribution / build artefacts ────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+MANIFEST
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+secrets.yaml
+secrets.toml
+config.local.*
+api_keys.py
+
+# ── IDE / editor artefacts ───────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# ── Jupyter Notebooks ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Operating system artefacts ────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+
+# ── Testing & coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Logging & profiling ───────────────────────────────────────────────────────
+logs/
+*.log
+wandb/
+tensorboard_logs/
+runs/
+mlruns/
+*.prof
+
+# ── Temporary files ──────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.swo
+tmp/
+temp/
+```
